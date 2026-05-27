@@ -113,13 +113,13 @@ so may find themselves at a considerable disadvantage in the marketplace."
 ### Output
 
 ```
-Here's the reality: if your company isn't using AI yet, you're already behind. 
+Here's the reality: if a company isn't using AI yet, it's already behind. 
 That's not hype. The teams adopting these tools are cutting operational work in 
 half while everyone else is still doing things manually.
 
-Most of the industry leaders I follow made this shift a year ago. And the gap 
-between them and the holdouts is getting wider every quarter. It's not about 
-chasing trends. It's about staying functional in a market that's moved on.
+Industry leaders have already made this shift. And the gap between them and the 
+holdouts keeps getting wider. It's not about chasing trends. It's about staying 
+functional in a market that's moved on.
 ```
 
 ### Input
@@ -138,12 +138,12 @@ both their professional and personal lives."
 ### Output
 
 ```
-Look, everyone knows they should manage their time better. But here's what 
-actually clicked for me: it's not about cramming more in. It's about deciding 
-what matters before your inbox decides for you.
+Look, everyone knows they should manage their time better. But here's the thing 
+most people miss: it's not about cramming more in. It's about deciding what 
+matters before your inbox decides for you.
 
-When I started picking my top 3 things each morning - actually picking them, 
-not just vaguely intending to - the stress dropped fast. And studies back this 
-up. People who plan deliberately are just... happier. At work and at home. 
-Not because they do more, but because they waste less energy on the wrong stuff.
+Picking your top 3 priorities each morning - actually picking them, not just 
+vaguely intending to - makes a real difference. And the research backs this up. 
+People who plan deliberately report being happier. At work and at home. Not 
+because they do more, but because they waste less energy on the wrong stuff.
 ```
